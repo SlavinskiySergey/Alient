@@ -1,0 +1,15 @@
+"main.button.scan" = "Scan";
+"main.button.code" = "My Code";
+
+"confirmation.button.accept" = "I understand";
+"confirmation.button.close" = "Close";
+
+"camera.mock.title" = "This is mock camera view";
+"camera.mock.subtitle" = "Please simulate the shake gesture to open a popup";
+"camera.confirmation.title" = "This address is outside of Alien App";
+"camera.confirmation.subtitle" = "We don’t know who is the owner. Please, make sure that address is correct and proceed with caution";
+
+"qrCode.receive.title" = "Receive";
+"qrCode.copy.address.title" = "Address copied!";
+"qrCode.currencies.title" = "Aliencoin, Solana, US Dollar";
+"qrCode.description.subtitle" = "To send, use Alien or Solana network only";
